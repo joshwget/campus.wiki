@@ -60,3 +60,22 @@
   "reaction_types": []
 }
 ```
+
+## Shared a link
+
+## Shared a link to the group
+
+## Shared a page's photo
+
+## Shared a page's post to a group
+
+## Interested in an event
+
+## Unknown
+
+```
+{
+  "type": "UNKNOWN",
+  "raw_text": "..."
+}
+```
