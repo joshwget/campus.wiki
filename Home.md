@@ -71,6 +71,10 @@
 
 ## Interested in an event
 
+## Likes a page
+
+## Posted in a group (is this the same as a status?)
+
 ## Unknown
 
 ```
